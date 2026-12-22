@@ -1,11 +1,17 @@
 # EduAnalytics
 
-1. EduAnalytics is a Python project for analysing class assessment records.
-2. It reads student marks from a CSV file.
-3. It checks that marks are between 0 and 100.
-4. It calculates totals, percentages and class averages.
-5. It compares the highest and lowest marks in each subject.
-6. It prepares a student ranking based on total marks.
-7. It saves the ranking in a CSV report.
-8. Run the project with `python main.py`. The sample records are fictional.
-9. The project uses Python and CSV concepts taught in Class 12.
+EduAnalytics is a simple Class 12 Informatics Practices project.
+
+It uses Pandas to read student marks from a CSV file and calculate totals, percentages and subject averages. It uses Matplotlib to display a bar graph.
+
+The project demonstrates:
+
+1. Reading a CSV file with Pandas.
+2. Working with a DataFrame.
+3. Calculating totals and averages.
+4. Exporting a DataFrame to a CSV file.
+5. Drawing a bar graph with Matplotlib.
+
+Run the project with `python main.py`. The sample student records are fictional.
+
+Install the required libraries with `pip install pandas matplotlib`.
